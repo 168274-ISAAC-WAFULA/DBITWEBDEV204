@@ -1,0 +1,8 @@
+# Set the default behavior to automatically normalize line endings
+* text=auto
+
+# Explicitly set line endings for scripts and styles
+*.js text eol=lf
+*.css text eol=lf
+*.php text eol=lf
+*.txt text eol=lf
